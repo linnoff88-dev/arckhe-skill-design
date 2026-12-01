@@ -2,13 +2,14 @@
 
 <html class="dark" lang="en">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>Module 2.3 — canvas-design | Skill Design · ARCKHÉ AI</title>
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' } } } } }
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <style>
@@ -40,17 +41,17 @@
     html:not(.dark) .hover\:bg-emerald-500\/10:hover { background-color: rgba(5,150,105,0.08); }
     html:not(.dark) .hover\:text-purple-400:hover { color: #7c3aed; }
     html:not(.dark) .hover\:bg-purple-500\/10:hover { background-color: rgba(124,58,237,0.08); }
-    html:not(.dark) .hover\:text-amber-400:hover { color: #92400e; }
+    html:not(.dark) .hover\:text-amber-400:hover { color: #6C67BD; }
     html:not(.dark) .hover\:bg-amber-500\/10:hover { background-color: rgba(217,119,6,0.08); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-sky-300 { color: #0284c7; }
-    html:not(.dark) .hover\:text-sky-300:hover { color: #0284c7; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
-    html:not(.dark) .hover\:text-yellow-300:hover { color: #854d0e; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-sky-300 { color: #697B93; }
+    html:not(.dark) .hover\:text-sky-300:hover { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
+    html:not(.dark) .hover\:text-yellow-300:hover { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     /* dark mode border suavizado */
     .dark .border-dark-600 { border-color: #374151; }
@@ -94,9 +95,9 @@
 /* Viewport meta (se não existir) */
 
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha2/modulo-2-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha2/modulo-2-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha2/modulo-2-3.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-skill-design/arckhe-/curso/trilha2/modulo-2-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skill-design/arckhe-/en/curso/trilha2/modulo-2-3.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-skill-design/arckhe-/es/curso/trilha2/modulo-2-3.html" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha2/modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="modulo-2-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">EN</a><a href="../../../es/curso/trilha2/modulo-2-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">ES</a></div>
 <!-- NAV -->
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -170,10 +171,10 @@
 </lineargradient>
 <lineargradient id="blue-grad" x1="0%" x2="100%" y1="0%" y2="0%">
 <stop offset="0%" style="stop-color:#3b82f6;stop-opacity:1"></stop>
-<stop offset="100%" style="stop-color:#38bdf8;stop-opacity:1"></stop>
+<stop offset="100%" style="stop-color:#697B93;stop-opacity:1"></stop>
 </lineargradient>
 <lineargradient id="cyan-grad" x1="0%" x2="0%" y1="0%" y2="100%">
-<stop offset="0%" style="stop-color:#38bdf8;stop-opacity:0.9"></stop>
+<stop offset="0%" style="stop-color:#697B93;stop-opacity:0.9"></stop>
 <stop offset="100%" style="stop-color:#60a5fa;stop-opacity:0.3"></stop>
 </lineargradient>
 <filter id="glow-blue">
@@ -194,8 +195,8 @@
 <line x1="750" x2="750" y1="0" y2="320"></line>
 </g>
 <!-- Left: input block — "Filosofia" -->
-<rect fill="#0e1b26" height="140" rx="8" stroke="#38bdf8" stroke-width="1.5" width="160" x="30" y="90"></rect>
-<text fill="#38bdf8" font-family="monospace" font-size="11" letter-spacing="1" text-anchor="middle" x="110" y="120">PHILOSOPHY</text>
+<rect fill="#0e1b26" height="140" rx="8" stroke="#697B93" stroke-width="1.5" width="160" x="30" y="90"></rect>
+<text fill="#697B93" font-family="monospace" font-size="11" letter-spacing="1" text-anchor="middle" x="110" y="120">PHILOSOPHY</text>
 <text fill="#bfe6ff" font-family="monospace" font-size="9" text-anchor="middle" x="110" y="138">FROM DESIGN</text>
 <!-- mini canvas mockup inside -->
 <rect fill="#0d1e30" height="68" rx="4" stroke="#3b82f6" stroke-width="1" width="120" x="50" y="148"></rect>
@@ -203,7 +204,7 @@
 <rect fill="#0f2640" height="26" rx="2" width="52" x="112" y="154"></rect>
 <rect fill="#3b82f6" height="26" opacity="0.3" rx="2" width="52" x="112" y="186"></rect>
 <text fill="#60a5fa" font-family="monospace" font-size="8" text-anchor="middle" x="81" y="186">Chromatic</text>
-<text fill="#38bdf8" font-family="monospace" font-size="7" text-anchor="middle" x="138" y="170">Movement</text>
+<text fill="#697B93" font-family="monospace" font-size="7" text-anchor="middle" x="138" y="170">Movement</text>
 <!-- Arrow 1 -->
 <line stroke="url(#blue-grad)" stroke-width="2" x1="190" x2="240" y1="160" y2="160"></line>
 <polygon fill="#3b82f6" points="238,154 250,160 238,166"></polygon>
@@ -222,11 +223,11 @@
 <rect fill="#0f2a4a" height="20" rx="3" width="164" x="268" y="184"></rect>
 <text text-anchor="middle" x="350" y="198">4. Output .pdf / .png</text>
 <rect fill="#1a3a5c" height="20" opacity="0.6" rx="3" width="164" x="268" y="210"></rect>
-<text fill="#38bdf8" text-anchor="middle" x="350" y="224">Original design · no copying</text>
+<text fill="#697B93" text-anchor="middle" x="350" y="224">Original design · no copying</text>
 </g>
 <!-- Arrow 2 -->
 <line stroke="url(#blue-grad)" stroke-width="2" x1="450" x2="500" y1="160" y2="160"></line>
-<polygon fill="#38bdf8" points="498,154 510,160 498,166"></polygon>
+<polygon fill="#697B93" points="498,154 510,160 498,166"></polygon>
 <!-- Right outputs column -->
 <!-- .PNG box -->
 <rect fill="#0e1b26" height="70" rx="8" stroke="#3b82f6" stroke-width="1.5" width="130" x="514" y="60"></rect>
@@ -234,13 +235,13 @@
 <text fill="#bfe6ff" font-family="monospace" font-size="8" text-anchor="middle" x="579" y="99">Poster · OG Image</text>
 <text fill="#bfe6ff" font-family="monospace" font-size="8" text-anchor="middle" x="579" y="113">Hero · Thumbnail</text>
 <!-- .PDF box -->
-<rect fill="#0e1b26" height="70" rx="8" stroke="#38bdf8" stroke-width="1.5" width="130" x="514" y="148"></rect>
-<text fill="#38bdf8" font-family="monospace" font-size="10" text-anchor="middle" x="579" y="171">.PDF</text>
+<rect fill="#0e1b26" height="70" rx="8" stroke="#697B93" stroke-width="1.5" width="130" x="514" y="148"></rect>
+<text fill="#697B93" font-family="monospace" font-size="10" text-anchor="middle" x="579" y="171">.PDF</text>
 <text fill="#bfe6ff" font-family="monospace" font-size="8" text-anchor="middle" x="579" y="187">Printed art · Piece</text>
 <text fill="#bfe6ff" font-family="monospace" font-size="8" text-anchor="middle" x="579" y="201">Editorial · Material</text>
 <!-- Connector lines to outputs -->
 <line stroke="#3b82f6" stroke-dasharray="3,2" stroke-width="1" x1="510" x2="514" y1="120" y2="95"></line>
-<line stroke="#38bdf8" stroke-dasharray="3,2" stroke-width="1" x1="510" x2="514" y1="185" y2="183"></line>
+<line stroke="#697B93" stroke-dasharray="3,2" stroke-width="1" x1="510" x2="514" y1="185" y2="183"></line>
 <!-- Far right: downstream -->
 <rect fill="#0a1520" height="120" rx="10" stroke="#1e3a5f" stroke-width="1" width="180" x="680" y="100"></rect>
 <text fill="#60a5fa" font-family="monospace" font-size="10" text-anchor="middle" x="770" y="125">FINAL USE</text>
@@ -253,8 +254,8 @@
 <line stroke="#1e3a5f" stroke-dasharray="4,3" stroke-width="1.5" x1="644" x2="680" y1="160" y2="160"></line>
 <polygon fill="#1e3a5f" points="678,154 690,160 678,166"></polygon>
 <!-- Top label -->
-<text fill="#38bdf8" filter="url(#glow-blue)" font-family="monospace" font-size="13" letter-spacing="2" text-anchor="middle" x="450" y="30">VISUAL ART PIPELINE</text>
-<line opacity="0.4" stroke="#38bdf8" stroke-width="0.5" x1="180" x2="720" y1="38" y2="38"></line>
+<text fill="#697B93" filter="url(#glow-blue)" font-family="monospace" font-size="13" letter-spacing="2" text-anchor="middle" x="450" y="30">VISUAL ART PIPELINE</text>
+<line opacity="0.4" stroke="#697B93" stroke-width="0.5" x1="180" x2="720" y1="38" y2="38"></line>
 <!-- Bottom label -->
 <text fill="#3b82f6" font-family="monospace" font-size="9" opacity="0.6" text-anchor="middle" x="450" y="308">PHILOSOPHY → VISUAL EXPRESSION → FINAL FILE</text>
 </svg>
