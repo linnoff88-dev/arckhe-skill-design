@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Å½Â¨ Skill Design ê¢â¬â O arsenal de skills do Claude Code pra melhorar pêÂ¡ginas
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -28,7 +28,7 @@ como funciona por dentro êÂ· exemplo + prompt pronto êÂ· combina com &
 ## ê°Å¸ââ Curso irmêÂ£o
 
 A trilha de vêÂ­deo (HyperFrames/FFmpeg) êÂ© aprofundada no curso **HyperFrames**:
-[linnoff88-dev.github.io/arckhe-skill-hyperframes-videos](https://linnoff88-dev.github.io/arckhe-/)
+[https://linnoff88-dev.github.io/arckhe-skill-hyperframes-videos](https://linnoff88-dev.github.io/arckhe-/)
 
 ## ê°Å¸ââê¯Â¸Â Estrutura
 
@@ -48,6 +48,6 @@ ConteêÂºdo do [**ARCKHÉ AI**](https://ARCKHÉ AI) êÂ· 2026
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
