@@ -24,7 +24,7 @@ como funciona por dentro · exemplo + prompt pronto · combina com & limites.
 ## 🔗 Curso irmão
 
 A trilha de vídeo (HyperFrames/FFmpeg) é aprofundada no curso **HyperFrames**:
-[https://linnoff88-dev.github.io/arckhe-skill-design/skill-hyperframes-videos](https://linnoff88-dev.github.io/arckhe-skill-design/skill-hyperframes-videos/)
+[https://linnoff88-dev.github.io/arckhe-skill-design/skill-hyperframes-videos](https://linnoff88-dev.github.io/arckhe-skill-design/)
 
 ## 🗂️ Estrutura
 
